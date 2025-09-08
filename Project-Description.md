@@ -1,3 +1,6 @@
+#Project Pokédex
+by Team Rocket
+
 ## Description
 A web application for identifying Pokémon trading cards, relaying their metadata such as trade value, and providing descriptions of the Pokémon beyond what the physical card provides.
 
