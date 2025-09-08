@@ -1,4 +1,4 @@
-#Project Pokédex
+# Project Pokédex
 by Team Rocket
 
 ## Description
