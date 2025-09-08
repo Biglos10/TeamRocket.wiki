@@ -1,4 +1,5 @@
 # Team Rocket
+    Startup college machine learning production group focused on the development of the AI powered web application _______.
 
 ## Team Members
 - Ghosti Matas: Frontend Developer/UX Researcher
