@@ -6,7 +6,7 @@ A web application for identifying Pokémon trading cards, relaying their metadat
 
 ## Technologies
 - Front end: HTML/CSS
-- Backend: python
+- Backend: python / flask
 - AI: YOLO v8 and openAI CLIP 
 - Database: supabase
 
