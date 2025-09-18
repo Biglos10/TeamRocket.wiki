@@ -2,6 +2,9 @@
 You can use any other IDE that supports python and HTML VS code is recommended.
 https://code.visualstudio.com/
 
+# Install Python Plugins
+Install the Python plugins if required for your IDE
+
 # Install Python
 The version used here is 3.10
 https://www.python.org/downloads/
