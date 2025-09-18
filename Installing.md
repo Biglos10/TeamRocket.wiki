@@ -6,7 +6,7 @@ https://code.visualstudio.com/
 Install the Python plugins if required for your IDE
 
 # Install Python
-The version used here is 3.10
+The version used here is 3.10 for best compatibility 
 https://www.python.org/downloads/
 
 # Installing dependencies 
