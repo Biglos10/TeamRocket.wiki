@@ -1,5 +1,11 @@
+# Install Python
+The version used here is 3.10
+https://www.python.org/downloads/
 
 # Installing dependencies 
-Rub pip install torch faiss-cpu numpy Pillow ultralytics easyocr python-dotenv git+https://github.com/openai/CLIP.git
+Run:
 
-This will install all dependencies required 
+pip install torch faiss-cpu numpy Pillow ultralytics easyocr python-dotenv git+https://github.com/openai/CLIP.git
+
+This will install all dependencies required for the project
+
