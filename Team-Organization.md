@@ -6,5 +6,5 @@
 - Blake Mosley: Backend Developer
 - Uma Desai: Project Management/Repo Host
 - Carlos Diaz: QA 
-- Nura Mouktar: Tester
-
+- Nura Mouktar: QA
+All Programming with Python
