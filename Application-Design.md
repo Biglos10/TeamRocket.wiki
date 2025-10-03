@@ -5,6 +5,6 @@ Figma does not have built in version control. Any edits made must be added separ
 
 ## Process Flow
 - 
-![Pokedex Process Flow](Pokedex-process-flow.png)
+![Pokedex Process Flow](Pokedex-process-flow.drawio)
 
-[Edit this diagram in draw.io](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2Fumadesai217%2FTeamRocket%2FPokedex-process-flow.png)
+[Edit this diagram in draw.io](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2Fumadesai217%2FTeamRocket%2FPokedex-process-flow.drawio)
