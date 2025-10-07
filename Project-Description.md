@@ -23,5 +23,12 @@ A web application for identifying Pokémon trading cards, relaying their metadat
 - AI models/API's: YOLO v8 / openAI CLIP / openAI API(LLM)
 - Database: supabase(postgre SQL)
 
+## Components of an AI
+- ML card identification 
+- Profile creation
+- Card collection 
+- Card meta data display
+- AI voice relay
+
 ## Client
 Startup
