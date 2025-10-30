@@ -63,10 +63,7 @@ The architecture follows a client-server model, where the client (web app user) 
 - The frontend displays results and optionally delivers spoken feedback.
 - The scan and metadata are stored in the user’s profile for future access.
 
-<html>
-  <body>
-    <!--StartFragment-->
-<b style="font-weight:normal;" id="docs-internal-guid-1a9154ac-7fff-26c1-3eec-a789c762af54"><h2 dir="ltr" style="line-height:1.38;margin-top:18pt;margin-bottom:4pt;"><span style="font-size:13.999999999999998pt;font-family:'Times New Roman',serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Core Features</span></h2><div dir="ltr" style="margin-left:0pt;" align="left">
+## Core Features
 ID | Requirement | Description | Priority
 -- | -- | -- | --
 A01 | Card scanning with ML | Identify cards with 90% accuracy using machine learning. | High
@@ -78,22 +75,12 @@ A06 | Phone camera access and use | Ensures seamless integration with device cam
 A07 | Library of previous scans | Stores and organizes past scanned cards for user reference. | High
 A08 | WCAG compliant accessibility settings | Guarantees an inclusive experience for all users. | High
 
-    </div></b><!--EndFragment-->
-  </body>
-</html>
-
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-bfedfb63-7fff-13da-a80e-92eaa70b4af8"><h2 dir="ltr" style="line-height:1.38;margin-top:18pt;margin-bottom:4pt;"><span style="font-size:13.999999999999998pt;font-family:'Times New Roman',serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Desired Features</span></h2><div dir="ltr" style="margin-left:0pt;" align="left">
+## Desired Features
 ID | Requirement | Description | Priority
 -- | -- | -- | --
 B01 | Interactive AI agent | Guides users through the application, enhancing user engagement. | Medium
 B02 | Comprehensive card library | Includes an extensive range of cards in the Trading Card Game (TCG). | Medium
 B03 | Additional accessibility features | Offers enhanced user support for outlier conditions and disabilities. | Medium
-
-</div></b><!--EndFragment-->
-</body>
-</html>
 
 ## Functional Requirements
 - Card scanning accuracy of 90% or higher.
@@ -110,5 +97,5 @@ B03 | Additional accessibility features | Offers enhanced user support for outli
 Startup
 
 ## Links
-PRD https://docs.google.com/document/d/1IdabAe885R589m4nEzICvpH_icH8tQpuTtFNT0X55Xs/edit?usp=sharing
-ADD https://docs.google.com/document/d/1545FrxBEFm8dOXLPbIuRVWkcU58lHrK0eKdMFFPrMco/edit?tab=t.0
+- PRD https://docs.google.com/document/d/1IdabAe885R589m4nEzICvpH_icH8tQpuTtFNT0X55Xs/edit?usp=sharing
+- ADD https://docs.google.com/document/d/1545FrxBEFm8dOXLPbIuRVWkcU58lHrK0eKdMFFPrMco/edit?tab=t.0
