@@ -82,6 +82,15 @@ B01 | Interactive AI agent | Guides users through the application, enhancing use
 B02 | Comprehensive card library | Includes an extensive range of cards in the Trading Card Game (TCG). | Medium
 B03 | Additional accessibility features | Offers enhanced user support for outlier conditions and disabilities. | Medium
 
+## Aspired Features
+ID | Requirement | Description | Priority
+-- | -- | -- | --
+C01 | Customizable themes | Allows users to personalize the user interface according to their preferences. | Low
+C02 | Unlockable card sleeves | Enhances user collection by offering unique sleeve designs. | Low
+C03 | Animated libraries | Provides a more dynamic and engaging visual experience. | Low
+C04 | Interactive card viewer | Offers immersive exploration of card details and features. | Low
+C05 | Sound effects and AI reactions | Enriches user experience with additional auditory elements. | Low
+
 ## Functional Requirements
 - Card scanning accuracy of 90% or higher.
 - 100% accuracy in information relayed to users.
@@ -95,7 +104,3 @@ B03 | Additional accessibility features | Offers enhanced user support for outli
 
 ## Client
 Startup
-
-## Links
-- PRD https://docs.google.com/document/d/1IdabAe885R589m4nEzICvpH_icH8tQpuTtFNT0X55Xs/edit?usp=sharing
-- ADD https://docs.google.com/document/d/1545FrxBEFm8dOXLPbIuRVWkcU58lHrK0eKdMFFPrMco/edit?tab=t.0
