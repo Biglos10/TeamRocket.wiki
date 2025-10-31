@@ -1,4 +1,4 @@
-# Legal Issues
+# Project Legality
 ## Copyright
 - **Risk(Critical)**: The Pokémon artwork and images belong to the Pokémon company, using open source API’s based on their legal trademark could potentially lead to breach of copyright or other legal ramifications.
 
