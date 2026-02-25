@@ -2,9 +2,8 @@
   Startup college machine learning production group focused on the development of the AI powered web application Project Pokédex.
 
 ## Team Members
-- Ghosti Matas: Frontend Developer/UX Researcher
-- Blake Mosley: Backend Developer
-- Uma Desai: Project Management/Repo Host
-- Carlos Diaz: QA 
-- Nura Mouktar: QA
-All Programming with Python
+- Ghosti Matas: UX Designer, Assistant Database programmer, 
+- Blake Mosley: Backend and machine learning model dev
+- Uma Desai: Database and cloud service engineer
+- Carlos Diaz: Team/Project Management, Frontend dev
+- Nura Mouktar: Frontend dev
