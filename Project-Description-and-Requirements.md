@@ -38,30 +38,31 @@ The architecture follows a client-server model, where the client (web app user) 
 
 ### Backend
 - Language: Python
-- Framework: Flask, Pytorch
-- Software tools: Pokémon TCG SDK 
+- Framework: FastAPI, Pytorch
+- Software tools: Pokémon TCG SDK, TCGCSV
+- Serverless Compute: AWS Lambda
 - Role: Handling API requests, routing, business logic, ML model interaction, and communication with the database.
 
 ### Database/Service
-- Database: Supabase (PostgreSQL)
+- Database: AWS DynamoDB
 - API: Pokémon TCG SDK Card data API
-- Storage: Supabase Storage Solution
+- Storage: AWS DynamoDB
 - Role: User profiles, authentication data, and saved card collection data.
 
 ### ML APIs
 - YOLO v8: Object detection for card identification. 
 - CLIP: Image-text matching to enhance card recognition accuracy.
-- (tensorflow/Open AI: local ML usage if necessary vs. online ML dependency)
-- OpenAI API (LLM): Conversational AI and voice relay integration. 
+- VertexAI(LLM): Conversational AI Agent and voice relay integration. 
 
 ## High-Level Flow:
-- The user opens the web app and logs in.
-- The user scans a card using the camera.
+- The user opens the web app and logs in using a mobile device of their choice.
+- The user scans a Pokémon or One Piece card using the camera.
 - The image is sent to the backend for preprocessing and ML inference.
 - The ML model identifies the card and returns metadata.
 - The backend fetches supplementary details (trade value, set, etc.).
-- The frontend displays results and optionally delivers spoken feedback.
+- The frontend displays results and delivers real time generative vocal feedback.
 - The scan and metadata are stored in the user’s profile for future access.
+
 
 ## Core Features
 ID | Requirement | Description | Priority
