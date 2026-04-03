@@ -1,2 +1,48 @@
-<img width="5565" height="3461" alt="postgres" src="https://github.com/user-attachments/assets/8c98f237-bcdf-4b7e-925e-2f17ba9d172c" />
-hh
+Table Name: CardInfo
+id uuid
+created-at timestamp
+Set hash
+id string
+name string
+series string
+printed_total integer
+total integer
+tcg-player hash
+Url
+Price
+Low
+Mid 
+High
+Market
+Last updated
+number string
+card-name string
+pokemon-type list(string)
+Grass
+Fire
+Water
+Lightning
+Fighting
+Psychic
+Colorless
+Darkness
+Metal
+Dragon
+Fairy
+hp string
+weakness list(hash)
+resistance list(hash)
+retreat-cost list(string)
+supertype (string)
+Energy
+Trainer
+Pokemon
+subtype list(string)
+Attacks
+Name
+Description
+Cost
+Damage
+
+
+
